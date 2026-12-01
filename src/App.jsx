@@ -49,6 +49,8 @@ const App = () => {
       image:
         "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900",
       technologies: ["React", "HTML", "CSS"],
+       liveUrl: "https://modern-restaurant-iota.vercel.app/",
+        githubUrl: "https://github.com/fasweldeveloper/modern-restaurant",
     },
     {
       number: "04",
@@ -71,6 +73,8 @@ const App = () => {
       image:
         "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900",
       technologies: ["React", "HTML", "CSS"],
+      liveUrl: "https://vercel.com/faswel/football-players",
+      githubUrl: "https://github.com/fasweldeveloper/football-players",
     },
   ];
 
