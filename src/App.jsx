@@ -25,8 +25,8 @@ const App = () => {
       image:
         "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900",
       technologies: ["React", "HTML", "CSS"],
-         liveUrl: "https://smartphone-shopping-murex.vercel.app/",
-         githubUrl: "https://github.com/fasweldeveloper/smartphone-shopping",
+      liveUrl: "https://smartphone-shopping-murex.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/smartphone-shopping",
     },
     {
       number: "02",
@@ -37,8 +37,8 @@ const App = () => {
       image:
         "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900",
       technologies: ["React", "HTML", "CSS"],
-       liveUrl: "https://luxury-real.vercel.app/",
-       githubUrl: "https://github.com/fasweldeveloper/luxury-real",
+      liveUrl: "https://luxury-real.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/luxury-real",
     },
     {
       number: "03",
@@ -49,8 +49,8 @@ const App = () => {
       image:
         "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900",
       technologies: ["React", "HTML", "CSS"],
-       liveUrl: "https://modern-restaurant-iota.vercel.app/",
-        githubUrl: "https://github.com/fasweldeveloper/modern-restaurant",
+      liveUrl: "https://modern-restaurant-iota.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/modern-restaurant",
     },
     {
       number: "04",
@@ -76,43 +76,54 @@ const App = () => {
       liveUrl: "https://football-players-ashy.vercel.app/",
       githubUrl: "https://github.com/fasweldeveloper/football-players",
     },
-  {
-    number: "01",
-    title: "Football News Website",
-    category: "Sports & News Platform",
-    description:
-      "A modern football news platform featuring football updates, match information, players and an engaging sports experience.",
-    image:
-      "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=900",
-    technologies: ["React", "JavaScript", "HTML5", "CSS3"],
-    liveUrl: "https://football-news-two-ecru.vercel.app/",
-    githubUrl: "https://github.com/fasweldeveloper/football-news"
-  },
-  {
-    number: "02",
-    title: "Restaurant Website",
-    category: "Restaurant & Food",
-    description:
-      "A beautiful and responsive restaurant website showcasing delicious meals, food categories, special dishes and a professional dining experience.",
-    image:
-      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900",
-    technologies: ["React", "JavaScript", "HTML5", "CSS3"],
-    liveUrl: "https://restaurant-website-seven-sooty.vercel.app/",
-    githubUrl: "https://github.com/fasweldeveloper/restaurant-website"
-  },
-  {
-  number: "04",
-  title: "Online Shopping Website",
-  category: "E-commerce Platform",
-  description:
-    "A responsive online shopping website designed to provide customers with a smooth shopping experience, product browsing and an attractive online store interface.",
-  image:
-    "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900",
-  technologies: ["React", "JavaScript", "HTML5", "CSS3"],
-  liveUrl: "https://online-shopping-nine-pi.vercel.app/",
-  githubUrl: "https://github.com/fasweldeveloper/online-shopping"
-  }
+    {
+      number: "06",
+      title: "Football News Website",
+      category: "Sports & News Platform",
+      description:
+        "A modern football news platform featuring football updates, match information, players and an engaging sports experience.",
+      image:
+        "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=900",
+      technologies: ["React", "JavaScript", "HTML5", "CSS3"],
+      liveUrl: "https://football-news-two-ecru.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/football-news",
+    },
+    {
+      number: "07",
+      title: "Restaurant Website",
+      category: "Restaurant & Food",
+      description:
+        "A beautiful and responsive restaurant website showcasing delicious meals, food categories, special dishes and a professional dining experience.",
+      image:
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900",
+      technologies: ["React", "JavaScript", "HTML5", "CSS3"],
+      liveUrl: "https://restaurant-website-seven-sooty.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/restaurant-website",
+    },
+    {
+      number: "08",
+      title: "Online Shopping Website",
+      category: "E-commerce Platform",
+      description:
+        "A responsive online shopping website designed to provide customers with a smooth shopping experience, product browsing and an attractive online store interface.",
+      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900",
+      technologies: ["React", "JavaScript", "HTML5", "CSS3"],
+      liveUrl: "https://online-shopping-nine-pi.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/online-shopping",
+    },
 
+    {
+      title: "SOKO CONNECT",
+      category: "Online Marketplace",
+      description:
+      "A modern online marketplace platform designed to connect buyers and sellers, making it easier to discover products and explore online shopping.",
+      image:
+      "https://static.vecteezy.com/system/resources/thumbnails/087/833/046/small/woman-shopping-for-product-in-supermarket-aisle-photo.jpg",
+      technologies: ["React", "JavaScript", "HTML", "CSS"],
+      liveUrl: "https://soko-connect-27ad.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/soko-connect"
+
+    }
   ];
 
   const services = [
