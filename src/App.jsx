@@ -24,7 +24,9 @@ const App = () => {
         "A modern smartphone shopping website displaying different smartphone brands, product information and attractive shopping layouts.",
       image:
         "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900",
-      technologies: ["React", "HTML", "CSS"],
+      technologies: ["React", "HTML", "CSS"],   
+      liveUrl: "https://smartphone-shopping-murex.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/smartphone-shopping",
     },
     {
       number: "02",
