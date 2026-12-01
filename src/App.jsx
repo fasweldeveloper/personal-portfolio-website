@@ -37,7 +37,7 @@ const App = () => {
       image:
         "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900",
       technologies: ["React", "HTML", "CSS"],
-       liveUrl: "https://vercel.com/faswel/luxury-real",
+       liveUrl: "https://luxury-real.vercel.app/",
        githubUrl: "https://github.com/fasweldeveloper/luxury-real",
     },
     {
@@ -73,9 +73,46 @@ const App = () => {
       image:
         "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900",
       technologies: ["React", "HTML", "CSS"],
-      liveUrl: "https://vercel.com/faswel/football-players",
+      liveUrl: "https://football-players-ashy.vercel.app/",
       githubUrl: "https://github.com/fasweldeveloper/football-players",
     },
+  {
+    number: "01",
+    title: "Football News Website",
+    category: "Sports & News Platform",
+    description:
+      "A modern football news platform featuring football updates, match information, players and an engaging sports experience.",
+    image:
+      "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=900",
+    technologies: ["React", "JavaScript", "HTML5", "CSS3"],
+    liveUrl: "https://football-news-two-ecru.vercel.app/",
+    githubUrl: "https://github.com/fasweldeveloper/football-news"
+  },
+  {
+    number: "02",
+    title: "Restaurant Website",
+    category: "Restaurant & Food",
+    description:
+      "A beautiful and responsive restaurant website showcasing delicious meals, food categories, special dishes and a professional dining experience.",
+    image:
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900",
+    technologies: ["React", "JavaScript", "HTML5", "CSS3"],
+    liveUrl: "https://restaurant-website-seven-sooty.vercel.app/",
+    githubUrl: "https://github.com/fasweldeveloper/restaurant-website"
+  },
+  {
+  number: "04",
+  title: "Online Shopping Website",
+  category: "E-commerce Platform",
+  description:
+    "A responsive online shopping website designed to provide customers with a smooth shopping experience, product browsing and an attractive online store interface.",
+  image:
+    "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900",
+  technologies: ["React", "JavaScript", "HTML5", "CSS3"],
+  liveUrl: "https://online-shopping-nine-pi.vercel.app/",
+  githubUrl: "https://github.com/fasweldeveloper/online-shopping"
+  }
+
   ];
 
   const services = [
