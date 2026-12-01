@@ -1,4 +1,3 @@
-
 import React from "react";
 import "./App.css";
 
@@ -8,50 +7,65 @@ const App = () => {
     { icon: "🎨", name: "CSS3", description: "Web Styling" },
     { icon: "⚛️", name: "React", description: "Frontend Development" },
     { icon: "💻", name: "JSX", description: "React Development" },
-    { icon: "📱", name: "Responsive Design", description: "Mobile Friendly Websites" },
+    {
+      icon: "📱",
+      name: "Responsive Design",
+      description: "Mobile Friendly Websites",
+    },
     { icon: "🛠️", name: "Acode / VS Code", description: "Development Tools" },
   ];
 
   const projects = [
-  
     {
       number: "01",
       title: "Smartphone Store",
       category: "E-commerce Website",
-      description: "A modern smartphone shopping website displaying different smartphone brands, product information and attractive shopping layouts.",
-      image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900",
+      description:
+        "A modern smartphone shopping website displaying different smartphone brands, product information and attractive shopping layouts.",
+      image:
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900",
       technologies: ["React", "HTML", "CSS"],
     },
     {
       number: "02",
       title: "Luxury Real Estate",
       category: "Real Estate Website",
-      description: "A premium property website showcasing luxury homes, modern apartments and beautiful real estate photography.",
-      image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900",
+      description:
+        "A premium property website showcasing luxury homes, modern apartments and beautiful real estate photography.",
+      image:
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900",
       technologies: ["React", "HTML", "CSS"],
     },
     {
       number: "03",
       title: "Modern Restaurant",
       category: "Restaurant Website",
-      description: "A professional restaurant website showcasing delicious meals, food categories, chef specials and restaurant information.",
-      image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900",
+      description:
+        "A professional restaurant website showcasing delicious meals, food categories, chef specials and restaurant information.",
+      image:
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900",
       technologies: ["React", "HTML", "CSS"],
     },
     {
       number: "04",
       title: "Luxury Cars",
       category: "Automotive Website",
-      description: "A luxury automotive showcase featuring premium vehicles, sports cars and modern automotive website design.",
-      image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900",
+      description:
+        "A luxury automotive showcase featuring premium vehicles, sports cars and modern automotive website design.",
+      image:
+        "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900",
       technologies: ["React", "HTML", "CSS"],
+      liveUrl: "https://luxury-cars-rho.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/luxury-cars",
     },
     {
       number: "05",
       title: "Football Players",
       category: "Sports Website",
-      description: "A football players showcase presenting famous football stars, player profiles, clubs and football photography.",
-      image: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900",
+      description:
+        "A football players showcase presenting famous football stars, player profiles, clubs and football photography.",
+      image:
+        "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900",
       technologies: ["React", "HTML", "CSS"],
     },
   ];
@@ -60,31 +74,37 @@ const App = () => {
     {
       icon: "🖥️",
       title: "Frontend Development",
-      description: "Building attractive, responsive and user-friendly website interfaces using HTML, CSS and React.",
+      description:
+        "Building attractive, responsive and user-friendly website interfaces using HTML, CSS and React.",
     },
     {
       icon: "⚛️",
       title: "React Development",
-      description: "Creating modern React-based web interfaces and reusable user interface components.",
+      description:
+        "Creating modern React-based web interfaces and reusable user interface components.",
     },
     {
       icon: "📱",
       title: "Responsive Web Design",
-      description: "Designing websites that look professional on smartphones, tablets and desktop computers.",
+      description:
+        "Designing websites that look professional on smartphones, tablets and desktop computers.",
     },
     {
       icon: "🎨",
       title: "UI Implementation",
-      description: "Turning website design ideas into beautiful and well-structured frontend experiences.",
+      description:
+        "Turning website design ideas into beautiful and well-structured frontend experiences.",
     },
   ];
 
   return (
     <div className="portfolio">
-
       {/* NAVIGATION */}
       <nav className="navbar">
-        <a href="#home" className="logo"> <span>F</span>C.</a>
+        <a href="#home" className="logo">
+          {" "}
+          <span>F</span>C.
+        </a>
 
         <div className="nav-links">
           <a href="#home">Home</a>
@@ -95,7 +115,9 @@ const App = () => {
           <a href="#contact">Contact</a>
         </div>
 
-        <a href="#contact" className="nav-btn">Hire Me ↗</a>
+        <a href="#contact" className="nav-btn">
+          Hire Me ↗
+        </a>
       </nav>
 
       {/* HERO */}
@@ -119,10 +141,9 @@ const App = () => {
           </h2>
 
           <p className="hero-description">
-            I'm a passionate software developer focused on building
-            modern, attractive and responsive websites using HTML,
-            CSS, JSX and React. I enjoy turning creative ideas into
-            meaningful digital experiences.
+            I'm a passionate software developer focused on building modern,
+            attractive and responsive websites using HTML, CSS, JSX and React. I
+            enjoy turning creative ideas into meaningful digital experiences.
           </p>
 
           <div className="hero-buttons">
@@ -135,8 +156,20 @@ const App = () => {
           </div>
 
           <div className="hero-socials">
-            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a
+              href="https://github.com/fasweldeveloper"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn ↗
+            </a>
             <a href="mailto:cfaswel@gmail.com">Email ↗</a>
           </div>
         </div>
@@ -158,13 +191,21 @@ const App = () => {
             <p>Software Developer</p>
 
             <div className="code-preview">
-              <p><span>const</span> developer = {"{"}</p>
-              <p> name: <b>"Fasuel"</b>,</p>
+              <p>
+                <span>const</span> developer = {"{"}
+              </p>
+              <p>
+                {" "}
+                name: <b>"Fasuel"</b>,
+              </p>
               <p> skills: [</p>
               <p className="code-indent">"HTML", "CSS",</p>
               <p className="code-indent">"JSX", "React"</p>
               <p> ],</p>
-              <p> passion: <b>"Building the Web"</b></p>
+              <p>
+                {" "}
+                passion: <b>"Building the Web"</b>
+              </p>
               <p>{"}"}</p>
             </div>
 
@@ -213,7 +254,9 @@ const App = () => {
       <section className="section about" id="about">
         <div className="section-heading">
           <span>GET TO KNOW ME</span>
-          <h2>About <span>Me</span></h2>
+          <h2>
+            About <span>Me</span>
+          </h2>
           <p>A little introduction about who I am and what I do.</p>
         </div>
 
@@ -235,22 +278,21 @@ const App = () => {
             </h3>
 
             <p>
-              My name is Fasuel Tsuma Chilumo, and I am an aspiring
-              software developer from Kenya with a passion for
-              technology, creativity and problem-solving.
+              My name is Fasuel Tsuma Chilumo, and I am an aspiring software
+              developer from Kenya with a passion for technology, creativity and
+              problem-solving.
             </p>
 
             <p>
-              I have been developing my skills in HTML, CSS, JSX
-              and React through practical website development
-              projects. I enjoy designing modern interfaces and
-              transforming ideas into responsive websites.
+              I have been developing my skills in HTML, CSS, JSX and React
+              through practical website development projects. I enjoy designing
+              modern interfaces and transforming ideas into responsive websites.
             </p>
 
             <p>
-              My goal is to continue growing as a software developer,
-              gain professional experience, work with innovative
-              people and create digital solutions that make a difference.
+              My goal is to continue growing as a software developer, gain
+              professional experience, work with innovative people and create
+              digital solutions that make a difference.
             </p>
 
             <div className="about-details">
@@ -272,7 +314,9 @@ const App = () => {
               </div>
             </div>
 
-            <a href="#contact" className="primary-btn">Let's Talk ↗</a>
+            <a href="#contact" className="primary-btn">
+              Let's Talk ↗
+            </a>
           </div>
         </div>
       </section>
@@ -281,7 +325,9 @@ const App = () => {
       <section className="section skills-section" id="skills">
         <div className="section-heading">
           <span>MY EXPERTISE</span>
-          <h2>Technical <span>Skills</span></h2>
+          <h2>
+            Technical <span>Skills</span>
+          </h2>
           <p>Technologies and tools I use in my development journey.</p>
         </div>
 
@@ -307,10 +353,12 @@ const App = () => {
       <section className="section projects-section" id="projects">
         <div className="section-heading">
           <span>MY RECENT WORK</span>
-          <h2>Featured <span>Projects</span></h2>
+          <h2>
+            Featured <span>Projects</span>
+          </h2>
           <p>
-            A collection of website concepts and practical projects
-            developed during my learning journey.
+            A collection of website concepts and practical projects developed
+            during my learning journey.
           </p>
         </div>
 
@@ -334,8 +382,19 @@ const App = () => {
                 </div>
 
                 <div className="project-links">
-                  <a href="#contact">View Project ↗</a>
-                  <a href="https://github.com/" target="_blank" rel="noreferrer">
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Preview ↗
+                  </a>
+
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     Source Code ↗
                   </a>
                 </div>
@@ -349,7 +408,9 @@ const App = () => {
       <section className="section services-section" id="services">
         <div className="section-heading">
           <span>WHAT I CAN OFFER</span>
-          <h2>My <span>Services</span></h2>
+          <h2>
+            My <span>Services</span>
+          </h2>
           <p>Digital services I am developing skills to provide.</p>
         </div>
 
@@ -369,7 +430,9 @@ const App = () => {
       <section className="section education-section" id="education">
         <div className="section-heading">
           <span>MY DEVELOPMENT JOURNEY</span>
-          <h2>Education & <span>Experience</span></h2>
+          <h2>
+            Education & <span>Experience</span>
+          </h2>
           <p>My journey towards becoming a professional developer.</p>
         </div>
 
@@ -380,9 +443,8 @@ const App = () => {
               <span>SOFTWARE DEVELOPMENT</span>
               <h3>System Software Development Studies</h3>
               <p>
-                Developing technical knowledge and practical skills
-                in software development, web technologies and
-                computer systems.
+                Developing technical knowledge and practical skills in software
+                development, web technologies and computer systems.
               </p>
             </div>
           </div>
@@ -393,9 +455,8 @@ const App = () => {
               <span>PRACTICAL LEARNING</span>
               <h3>Frontend Web Development</h3>
               <p>
-                Learning and practising HTML, CSS, JSX and React
-                by creating responsive websites and real-world
-                inspired projects.
+                Learning and practising HTML, CSS, JSX and React by creating
+                responsive websites and real-world inspired projects.
               </p>
             </div>
           </div>
@@ -406,9 +467,8 @@ const App = () => {
               <span>PERSONAL DEVELOPMENT</span>
               <h3>Building My Developer Portfolio</h3>
               <p>
-                Creating personal projects, improving design
-                abilities and continuously expanding my software
-                development knowledge.
+                Creating personal projects, improving design abilities and
+                continuously expanding my software development knowledge.
               </p>
             </div>
           </div>
@@ -419,10 +479,12 @@ const App = () => {
       <section className="cta-section">
         <div>
           <span>HAVE A PROJECT IN MIND?</span>
-          <h2>Let's Build Something <span>Amazing Together.</span></h2>
+          <h2>
+            Let's Build Something <span>Amazing Together.</span>
+          </h2>
           <p>
-            Have an idea, a business or an opportunity?
-            I would love to hear from you.
+            Have an idea, a business or an opportunity? I would love to hear
+            from you.
           </p>
         </div>
 
@@ -435,7 +497,9 @@ const App = () => {
       <section className="section contact-section" id="contact">
         <div className="section-heading">
           <span>GET IN TOUCH</span>
-          <h2>Contact <span>Me</span></h2>
+          <h2>
+            Contact <span>Me</span>
+          </h2>
           <p>Let's connect and discuss your next project or opportunity.</p>
         </div>
 
@@ -443,9 +507,8 @@ const App = () => {
           <div className="contact-information">
             <h3>Let's Talk About Your Project</h3>
             <p>
-              I am open to discussing website development,
-              collaborations, learning opportunities and
-              professional connections.
+              I am open to discussing website development, collaborations,
+              learning opportunities and professional connections.
             </p>
 
             <div className="contact-item">
@@ -473,8 +536,16 @@ const App = () => {
             </div>
 
             <div className="contact-socials">
-              <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
-              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://github.com/" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn
+              </a>
             </div>
           </div>
 
@@ -505,10 +576,12 @@ const App = () => {
       <footer className="footer">
         <div className="footer-content">
           <div className="footer-brand">
-            <a href="#home" className="logo">F<span>C</span>.</a>
+            <a href="#home" className="logo">
+              F<span>C</span>.
+            </a>
             <p>
-              Fasuel Tsuma Chilumo — Software developer passionate
-              about creating modern digital experiences.
+              Fasuel Tsuma Chilumo — Software developer passionate about
+              creating modern digital experiences.
             </p>
           </div>
 
@@ -524,8 +597,16 @@ const App = () => {
           <div className="footer-links">
             <h3>Connect With Me</h3>
             <a href="mailto:cfaswel@gmail.com">Email</a>
-            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn
+            </a>
             <a href="tel:0741887110">Call Me</a>
           </div>
         </div>
@@ -535,7 +616,6 @@ const App = () => {
           <p>Designed & Built with Passion ❤️</p>
         </div>
       </footer>
-
     </div>
   );
 };
