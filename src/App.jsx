@@ -111,9 +111,9 @@ const App = () => {
       liveUrl: "https://online-shopping-nine-pi.vercel.app/",
       githubUrl: "https://github.com/fasweldeveloper/online-shopping",
     },
-
     {
-      title: "SOKO CONNECT",
+      number: "09",
+      title: "Soko Connect",
       category: "Online Marketplace",
       description:
       "A modern online marketplace platform designed to connect buyers and sellers, making it easier to discover products and explore online shopping.",
@@ -122,8 +122,8 @@ const App = () => {
       technologies: ["React", "JavaScript", "HTML", "CSS"],
       liveUrl: "https://soko-connect-27ad.vercel.app/",
       githubUrl: "https://github.com/fasweldeveloper/soko-connect"
-
     }
+    
   ];
 
   const services = [
