@@ -122,8 +122,19 @@ const App = () => {
       technologies: ["React", "JavaScript", "HTML", "CSS"],
       liveUrl: "https://soko-connect-27ad.vercel.app/",
       githubUrl: "https://github.com/fasweldeveloper/soko-connect"
-    }
-    
+    },
+    {
+      number: "10",
+      title: "TECHSKILLS ACADEMY",
+      category: "Technology Training School",
+      description:
+     "A professional technology training school website designed to showcase technology courses, programming skills, IT training programs and learning opportunities. The platform helps students explore courses and discover opportunities to develop their technology skills.",
+      image:
+     "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
+      technologies: ["React", "JavaScript", "HTML", "CSS"],
+      liveUrl: "https://techskills-academy.vercel.app/",
+      githubUrl: "https://github.com/fasweldeveloper/techskills-academy"
+    },
   ];
 
   const services = [
