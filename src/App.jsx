@@ -135,6 +135,19 @@ const App = () => {
       liveUrl: "https://techskills-academy.vercel.app/",
       githubUrl: "https://github.com/fasweldeveloper/techskills-academy"
     },
+
+    {
+      number: "11",
+      title: "LAPTOPS SHOP",
+      category: "E-Commerce Website",
+      description:
+     "A modern and responsive laptop shopping website designed to showcase different laptop brands, specifications and prices. The platform provides customers with an easy way to explore laptops, compare available options and discover products for their computing needs.",
+     image:
+     "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800",
+     technologies: ["React", "JavaScript", "HTML", "CSS"],
+     liveUrl: "https://laptops-shop-flax.vercel.app/",
+     githubUrl: "https://github.com/fasweldeveloper/laptops-shop"
+  },
   ];
 
   const services = [
