@@ -148,6 +148,19 @@ const App = () => {
      liveUrl: "https://laptops-shop-flax.vercel.app/",
      githubUrl: "https://github.com/fasweldeveloper/laptops-shop"
   },
+
+  {
+    number: "12",
+    title: "AUTOMART KENYA",
+    category: "Automotive E-Commerce Website",
+    description:
+    "A modern and professional car dealership website designed to showcase vehicles available for sale in Kenya. The platform allows customers to explore different car models, view vehicle images, specifications and prices, learn about the dealership and discover their ideal vehicle through an easy-to-use browsing experience.",
+    image:
+    "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800",
+    technologies: ["React", "React Router", "JavaScript", "HTML", "CSS"],
+    liveUrl: "https://automart-kenya-tau.vercel.app/",
+    githubUrl: "https://github.com/fasweldeveloper/automart-kenya"
+  },
   ];
 
   const services = [
