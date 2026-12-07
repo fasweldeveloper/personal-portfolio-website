@@ -161,6 +161,19 @@ const App = () => {
     liveUrl: "https://automart-kenya-tau.vercel.app/",
     githubUrl: "https://github.com/fasweldeveloper/automart-kenya"
   },
+
+  {
+    number: "13",
+    title: "E-COMMERCE WEBSITE",
+    category: "Online Shopping Platform",
+    description:
+    "A modern and responsive e-commerce website designed to provide customers with a convenient online shopping experience. The platform allows users to explore different product categories, browse products, view product details and discover items through a user-friendly shopping interface.",
+    image:
+    "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800",
+    technologies: ["React", "React Router", "JavaScript", "HTML", "CSS"],
+    liveUrl: "https://e-commerce-alpha-seven-70.vercel.app/",
+    githubUrl: "https://github.com/fasweldeveloper/e-commerce"
+  },
   ];
 
   const services = [
