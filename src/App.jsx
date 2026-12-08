@@ -174,6 +174,26 @@ const App = () => {
     liveUrl: "https://e-commerce-alpha-seven-70.vercel.app/",
     githubUrl: "https://github.com/fasweldeveloper/e-commerce"
   },
+
+  {
+    number: "14",
+    title: "PESA TRACKER",
+    category: "Personal Finance Management System",
+    description:
+    "A modern and responsive personal finance management platform designed to help users manage their money effectively. The system allows users to track income and expenses, monitor financial transactions, manage monthly budgets, track savings and view financial summaries through an intuitive dashboard.",
+    image:
+    "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800",
+    technologies: [
+    "React",
+    "React Router",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Lucide React"
+  ],
+    liveUrl: "https://vercel.com/faswel/pesa-teacker",
+    githubUrl: "https://github.com/fasweldeveloper/pesa-tracker"
+  },
   ];
 
   const services = [
