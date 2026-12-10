@@ -214,6 +214,27 @@ const App = () => {
     liveUrl: "https://notes-flow-iota.vercel.app/login",
     githubUrl: "https://github.com/fasweldeveloper/notes-app"
  },
+
+ {
+    number: "16",
+    title: "SMARTPHONE INVENTORY DASHBOARD",
+    category: "Inventory Management System",
+    description:
+    "A modern and professional smartphone inventory management dashboard designed to help businesses manage their smartphone products efficiently. The system allows administrators to add, view, update and delete smartphone records, manage product images, monitor stock levels, track product prices and organize inventory through an intuitive dashboard.",
+    image:
+    "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800",
+    technologies: [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Supabase",
+    "PostgreSQL",
+    "React Icons"
+    ],
+    liveUrl: "https://smartphone-inventory-dashboard.vercel.app/",
+    githubUrl: "https://github.com/fasweldeveloper/product-dashbord"
+  },
   ];
 
   const services = [
