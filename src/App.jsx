@@ -194,6 +194,26 @@ const App = () => {
     liveUrl: "https://vercel.com/faswel/pesa-teacker",
     githubUrl: "https://github.com/fasweldeveloper/pesa-tracker"
   },
+
+  {
+    number: "15",
+    title: "NOTEFLOW",
+    category: "Notes Management System",
+    description:
+    "A modern and responsive notes management application designed to help users organize and manage their personal notes efficiently. The platform allows users to create accounts, log in securely, create, edit, delete and manage notes. It uses Supabase for authentication and PostgreSQL database storage, ensuring that each user can securely access their own notes.",
+    image:
+    "https://images.unsplash.com/photo-1517842645767-c639042777db?w=800",
+    technologies: [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Supabase",
+    "PostgreSQL"
+    ],
+    liveUrl: "https://notes-flow-iota.vercel.app/login",
+    githubUrl: "https://github.com/fasweldeveloper/notes-app"
+ },
   ];
 
   const services = [
