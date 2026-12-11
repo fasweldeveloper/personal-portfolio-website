@@ -191,7 +191,7 @@ const App = () => {
     "CSS",
     "Lucide React"
   ],
-    liveUrl: "https://vercel.com/faswel/pesa-teacker",
+    liveUrl: "https://pesa-tracker-six.vercel.app/",
     githubUrl: "https://github.com/fasweldeveloper/pesa-tracker"
   },
 
