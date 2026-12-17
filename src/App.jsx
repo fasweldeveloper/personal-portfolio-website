@@ -235,6 +235,108 @@ const App = () => {
     liveUrl: "https://smartphone-inventory-dashboard.vercel.app/",
     githubUrl: "https://github.com/fasweldeveloper/product-dashbord"
   },
+
+  {
+    number: "17",
+    title: "ADMINISTRATOR WEBSITE",
+    category: "Administration Management System",
+    description:
+    "A modern and professional administrator management platform designed to simplify administrative operations and business management. The system provides a secure login interface and an organized dashboard for managing information, monitoring activities and handling administrative tasks through a user-friendly interface.",
+    image:
+    "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800",
+    technologies: [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Supabase",
+    "PostgreSQL",
+    "React Icons"
+    ],
+    liveUrl: "https://administrator-website.vercel.app/login",
+    githubUrl: "https://github.com/fasweldeveloper/administrator-website"
+  },
+
+  {
+    number: "18",
+    title: "LIVE COMMUNITY REPORTER",
+    category: "Community Reporting System",
+    description:
+    "A modern community reporting platform designed to help residents report local problems and monitor community issues. The system provides an intuitive dashboard for submitting reports, tracking reported issues, viewing community updates and helping administrators manage and respond to reported problems efficiently.",
+    image:
+    "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800",
+    technologies: [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Supabase",
+    "PostgreSQL",
+    "React Icons"
+    ],
+    liveUrl: "https://live-community-reporter.vercel.app/",
+    githubUrl: "https://github.com/fasweldeveloper/live-community-reporter"
+  },
+  {
+    number: "19",
+    title: "GOALZONE FOOTBALL LIVE",
+    category: "Football News & Live Scores Platform",
+    description:
+    "A modern football platform designed for football fans to stay updated with the latest football news, live scores, match fixtures, league standings and team information. The platform provides an engaging football experience with real-time match updates and an easy-to-use interface.",
+    image:
+    "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800",
+    technologies: [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React Router",
+    "API Integration"
+    ],
+    liveUrl: "https://goalzone-football-live-ochre.vercel.app/",
+    githubUrl: "https://github.com/fasweldeveloper/goalzone-football-live"
+  },
+
+  {
+    number: "20",
+    title: "PITCHSIDE FOOTBALL HUB",
+    category: "Football Information Platform",
+    description:
+    "A professional football information platform built for football enthusiasts to explore football news, match updates, fixtures, results, team information and other football-related content. The platform features a modern responsive design that makes following football easier and more enjoyable.",
+    image:
+    "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800",
+    technologies: [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React Router",
+    "API Integration"
+    ],
+    liveUrl: "https://pitchside-football-hub.vercel.app/",
+    githubUrl: "https://github.com/fasweldeveloper/pitchside-football-hub"
+  },
+
+  {
+    number: "21",
+    title: "GLOBETREK",
+    category: "Travel & Tourism Platform",
+    description:
+    "A modern travel discovery and planning platform designed to help users explore destinations around the world. The application provides destination discovery, travel information, weather updates, currency conversion and useful travel planning tools through a beautiful and responsive interface.",
+    image:
+    "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800",
+    technologies: [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React Router",
+    "API Integration",
+    "PWA"
+    ],
+    liveUrl: "https://globetrek-lyart.vercel.app/",
+     githubUrl: "https://github.com/fasweldeveloper/globetrek"
+  },
   ];
 
   const services = [
