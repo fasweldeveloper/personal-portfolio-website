@@ -304,7 +304,7 @@ const App = () => {
     description:
     "A professional football information platform built for football enthusiasts to explore football news, match updates, fixtures, results, team information and other football-related content. The platform features a modern responsive design that makes following football easier and more enjoyable.",
     image:
-    "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800",
+    "https://upload.wikimedia.org/wikipedia/commons/2/24/Football_pitch_small.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
     technologies: [
     "React",
     "JavaScript",
@@ -354,8 +354,7 @@ const App = () => {
     "Supabase",
     "PostgreSQL"
     ],
-    liveUrl: "https://joblink-kenya-nu.vercel.app/
-    ",
+    liveUrl: "https://joblink-kenya-nu.vercel.app/",
     githubUrl: "https://github.com/fasweldeveloper/joblink-kenya"
   },
   ];
