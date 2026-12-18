@@ -337,6 +337,27 @@ const App = () => {
     liveUrl: "https://globetrek-lyart.vercel.app/",
      githubUrl: "https://github.com/fasweldeveloper/globetrek"
   },
+
+  {
+    title: "JOBLINK KENYA",
+    category: "Job Search & Recruitment Platform",
+    description:
+    "A modern job search and recruitment platform designed to connect job seekers with employers across Kenya. The platform provides an easy way to explore job opportunities, discover career openings, and connect with potential employers. It aims to simplify the recruitment process through a user-friendly and responsive interface.",
+    image:
+    "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800",
+    technologies: [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React Router",
+    "Supabase",
+    "PostgreSQL"
+    ],
+    liveUrl: "https://joblink-kenya-nu.vercel.app/
+    ",
+    githubUrl: "https://github.com/fasweldeveloper/joblink-kenya"
+  },
   ];
 
   const services = [
